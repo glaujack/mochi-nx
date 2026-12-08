@@ -47,3 +47,12 @@ com as **suas** credenciais da Twitch (`~/.mochi-igdb.json`, fora do repositóri
 
 `sdmc:/config/mochi/config.json`, por exemplo `{"servidor":"http://192.168.0.10:8080"}`. Os downloads ficam em
 `sdmc:/mochi/downloads/<jogo>/`. Cartões em FAT32 não aceitam arquivo maior que 4 GB.
+
+## Licença
+
+O código do Mochi é distribuído sob a [licença MIT](LICENSE). Componentes de terceiros mantêm as próprias licenças:
+
+- [Borealis](https://github.com/xfangfang/borealis): Apache-2.0
+- [JSON for Modern C++](https://github.com/nlohmann/json) (`json.hpp`): MIT
+- Fonte [Inter](https://github.com/rsms/inter): SIL Open Font License 1.1 (`LICENSE-Inter.txt` junto dos arquivos)
+- Material Icons: Apache-2.0
