@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+.venv/
+
+# builds e binários (publicar como Release, não no repositório)
+app/build_mac/
+app/build_switch/
+dist/
+service/mochi_svc/build/
+service/mochi_svc/*.elf
+service/mochi_svc/*.nso
+service/mochi_svc/*.nsp
+service/mochi_svc/*.npdm
+
+# configuração local e dados do usuário
+app/resources/config-dev.json
+tools/.igdb_cache.json
+server/jogos-teste/
+
+# arte de terceiros (capas, banners) e fonte com licença a confirmar
+app/resources/img/games/
+app/resources/fonts_app/copocopo*
+
+server/ui/fonts/copocopo*
+
+# fontes do sistema da Nintendo (proprietárias)
+app/resources/font/
