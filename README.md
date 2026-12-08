@@ -56,3 +56,4 @@ O código do Mochi é distribuído sob a [licença MIT](LICENSE). Componentes de
 - [JSON for Modern C++](https://github.com/nlohmann/json) (`json.hpp`): MIT
 - Fonte [Inter](https://github.com/rsms/inter): SIL Open Font License 1.1 (`LICENSE-Inter.txt` junto dos arquivos)
 - Material Icons: Apache-2.0
+- Certificados raiz (`cacert.pem`, do projeto curl a partir da Mozilla): MPL 2.0
